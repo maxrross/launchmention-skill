@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "launchmention": {
+      "type": "http",
+      "url": "https://launchmention.com/mcp"
+    }
+  }
+}

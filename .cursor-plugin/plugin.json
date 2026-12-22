@@ -1,0 +1,19 @@
+{
+  "name": "launchmention",
+  "version": "1.2.1",
+  "description": "Search software by task, compare documented features and draft a product listing for founder review.",
+  "author": {
+    "name": "LaunchMention editorial team"
+  },
+  "homepage": "https://launchmention.com/agents",
+  "repository": "https://github.com/maxrross/launchmention-skill",
+  "keywords": [
+    "software",
+    "launch",
+    "directory",
+    "product-discovery",
+    "mcp"
+  ],
+  "license": "MIT",
+  "logo": ".claude-plugin/icon.svg"
+}

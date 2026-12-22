@@ -10,6 +10,25 @@ Connect an MCP client to `https://launchmention.com/mcp` using Streamable HTTP. 
 - “Compare the caption export options for Descript and VEED. Show me the sources.”
 - “Check if my product is already listed on LaunchMention. Show me a draft before saving anything.”
 
+## Connect one client
+
+Start with one connection to avoid duplicate tools. Review the [skill](skills/launchmention/SKILL.md) and the manifest for your client before enabling it.
+
+| Client | Connection |
+| --- | --- |
+| Claude Code | Use `/plugin marketplace add maxrross/launchmention-skill` followed by `/plugin install launchmention@launchmention-tools`. This is the project’s own catalog. |
+| Gemini CLI | Run `gemini extensions install https://github.com/maxrross/launchmention-skill` and review the requested server. |
+| Cursor and compatible clients | Import the [MCP configuration](mcp.json) into your project's existing server settings. Preserve your other servers. |
+| Any Streamable HTTP client | Server URL `https://launchmention.com/mcp` with no authentication. |
+
+The manifests point only to LaunchMention. The remote service uses task vocabulary and public listing evidence. It does not run language models. Your client may have its own usage terms and costs.
+
+## Reproduce a search result
+
+Try the [first query](https://launchmention.com/api/products?q=transcribe+a+podcast+with+speaker+labels) and its [alternate wording](https://launchmention.com/api/products?q=transcribe+a+podcast+and+identify+speakers). Compare `results[0].slug` and `results[0].unmatched`. A matching word is a reason to check the linked documentation. It does not prove a tool works for your use case.
+
+See [12 paired searches](https://launchmention.com/research/product-search), [check a listing](https://launchmention.com/check) or [compare mentions with source links in an answer](https://launchmention.com/visibility). The citation checker runs locally in your browser.
+
 ## What gets shared
 
 Search queries and tool arguments go to LaunchMention. Keep confidential information out of them. Eight tools read or validate data. Only `prepare_submission` saves a draft. The review link is private and expires in 48 hours. A founder completes the form and confirms by email before editorial review.
@@ -21,3 +40,7 @@ Review the [agent guide](https://launchmention.com/agents), [editorial method](h
 Send security reports privately using the [security contact](https://launchmention.com/contact). Keep draft URLs, status tokens and personal data out of public issues.
 
 Maintained by the LaunchMention editorial team.
+
+## License and scope
+
+The [MIT License](LICENSE) covers the public skill and connector files in this repository. The LaunchMention name, logo, other brand assets and website code are excluded. No trademark rights are granted.

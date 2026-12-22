@@ -1,0 +1,10 @@
+{
+  "name": "launchmention",
+  "version": "1.2.1",
+  "description": "Search software by task, compare documented features and draft a product listing for founder review.",
+  "mcpServers": {
+    "launchmention": {
+      "httpUrl": "https://launchmention.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "launchmention-tools",
+  "owner": {
+    "name": "LaunchMention editorial team"
+  },
+  "plugins": [
+    {
+      "name": "launchmention",
+      "description": "Search software by task, compare documented features and draft a product listing for founder review.",
+      "source": "./"
+    }
+  ],
+  "metadata": {
+    "description": "Install the LaunchMention directory skill and remote MCP connection."
+  }
+}
