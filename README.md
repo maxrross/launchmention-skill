@@ -12,7 +12,7 @@ Connect an MCP client to `https://launchmention.com/mcp` using Streamable HTTP. 
 
 ## What gets shared
 
-Search queries and tool arguments go to LaunchMention. Keep confidential information out of them. Seven tools read or validate data. Only `prepare_submission` saves a draft. The review link is private and expires in 48 hours. A founder completes the form and confirms by email before editorial review.
+Search queries and tool arguments go to LaunchMention. Keep confidential information out of them. Eight tools read or validate data. Only `prepare_submission` saves a draft. The review link is private and expires in 48 hours. A founder completes the form and confirms by email before editorial review.
 
 Review the [agent guide](https://launchmention.com/agents), [editorial method](https://launchmention.com/methodology) and [privacy notice](https://launchmention.com/privacy). You can compare the file with the [published digest](https://launchmention.com/.well-known/agent-skills/index.json). Review changes before updating a pinned version.
 
