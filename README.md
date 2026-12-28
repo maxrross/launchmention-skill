@@ -6,6 +6,9 @@
 
 [Filter software by platform, export format or feature](https://launchmention.com/find?utm_source=github_skill#requirements). For example, select Linux and GIF to find screen recorders that can export an animation.
 
+- [Check an Insomnia export](https://launchmention.com/alternatives/insomnia?utm_source=github_skill#check-export) before moving to Bruno. Count requests, environments and scripts without uploading your file.
+- [Find a Calendly alternative](https://launchmention.com/alternatives/calendly?utm_source=github_skill#calendar-finder) that checks for conflicts across calendars.
+- Compare two quotes for [Clerk authentication](https://launchmention.com/products/clerk?utm_source=github_skill#estimate) or [ElevenLabs transcription](https://launchmention.com/products/elevenlabs?utm_source=github_skill#estimate) using your own usage and rates.
 - [Compare Supabase, Neon and Nhost](https://launchmention.com/alternatives/supabase?utm_source=github_skill#requirements) if you need database branches or authentication.
 - [Compare Vercel, Netlify, Render and Railway](https://launchmention.com/alternatives/vercel?utm_source=github_skill#requirements) if your app needs preview deployments or a background worker.
 
