@@ -1,6 +1,12 @@
 # LaunchMention
 
-[LaunchMention](https://launchmention.com/) is a software directory for people and AI agents. This repository contains its [official Markdown skill](skills/launchmention/SKILL.md) and the [remote MCP server description](server.json).
+[LaunchMention](https://launchmention.com/) is a software directory for people and AI agents. This repository contains its [directory skill](skills/launchmention/SKILL.md), [launch preparation skill](skills/launch-prep/SKILL.md) and the [remote MCP server description](server.json).
+
+## Prepare a product launch
+
+[Read the launch preparation skill](skills/launch-prep/SKILL.md) and copy it into your agent’s skills directory under `launch-prep/`. Try “Prepare my app for launch. Check the first visit on desktop and mobile, capture screenshots, write the listing and find three relevant questions from potential users.”
+
+The skill works with a public website or a local preview. It asks your agent to create a folder with the assets that it can verify, a report and a JSON file. It requires no directory account. The available browser and file tools determine which assets your agent can create.
 
 ## Compare products in your browser
 
@@ -14,7 +20,7 @@
 
 ## Try it
 
-Connect an MCP client to `https://launchmention.com/mcp` using Streamable HTTP. You can also review the single SKILL.md and copy it into your client’s skills directory under `launchmention/`. There are no local scripts, hooks, binaries or runtime dependencies in this repository.
+Connect an MCP client to `https://launchmention.com/mcp` using Streamable HTTP. You can also review the directory SKILL.md and copy it into your client’s skills directory under `launchmention/`. There are no local scripts, hooks, binaries or runtime dependencies in this repository.
 
 - “Find a tool for monitoring API uptime. Which requirements are missing from the top matches?”
 - “Compare the caption export options for Descript and VEED. Show me the sources.”
